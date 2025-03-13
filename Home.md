@@ -25,11 +25,13 @@ This project aims to develop a WebSocket-based chat room website that provides r
 - Packet visualization showing the flow of messages between client and server
 - User-friendly interface with interactive elements
 - Logging and analysis of packet data
+- DNS for local urls
 
 ## Technologies Used
 
 - HTML, CSS, JavaScript for frontend development
-- Node.js and Express for backend development
+- Node.js for backend development
+- Bind DNS for the DNS server
 - WebSocket library for real-time communication
 - Wireshark or similar tools for packet analysis
 
@@ -64,3 +66,6 @@ Coming Soon…
 ## Contact
 
 For any questions or feedback, please reach out to [SuperExago](https://github.com/jpang9431) or [UndefinedConcept](https://github.com/UndefinedConcept).
+
+## Temporary main documenation
+https://drive.google.com/drive/folders/1-Z9rLdhr7NSXQT61_HoFnXZUV_VJXYJw?usp=drive_link
